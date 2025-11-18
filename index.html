@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Wife?</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffcccc, #ffe6e6);
+            color: #333;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        button {
+            font-size: 1.2em;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #yesBtn {
+            background-color: #4CAF50;
+            color: white;
+        }
+        #noBtn {
+            background-color: #f44336;
+            color: white;
+        }
+        #response {
+            font-size: 1.5em;
+            margin-top: 20px;
+            display: none;
+        }
+        #celebration {
+            display: none;
+            font-size: 2em;
+            color: #ff69b4;
+        }
+    </style>
+</head>
+<body>
+    <h1>Will You Be My Wife?</h1>
+    <p>Hey Pankhurii ❤️, I've been thinking about you a lot, and I can't imagine my life without you. You're amazing, kind, and make me smile every day. Will you go out with me?</p>
+    <button id="yesBtn">Yes!</button>
+    <button id="noBtn">No</button>
+    <div id="response"></div>
+    <div id="celebration">🎉 Yay! Let's make some memories together! 🎉</div>
+
+    <script>
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+        const response = document.getElementById('response');
+        const celebration = document.getElementById('celebration');
+
+        yesBtn.addEventListener('click', () => {
+            response.style.display = 'none';
+            celebration.style.display = 'block';
+        });
+
+        noBtn.addEventListener('click', () => {
+            response.innerHTML = "That's okay! Friends forever? 😊";
+            response.style.display = 'block';
+            celebration.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
